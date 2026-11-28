@@ -22,74 +22,79 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/trade-page.css"/>
 <style>
-.compare-wrap{max-width:1100px;margin:0 auto;padding-left:32px;padding-right:32px}
-.compare-hero{background:#f7f8fa;padding:92px 0 78px;border-bottom:1px solid #e5e7eb}
-.compare-hero h1{font:400 clamp(48px,7vw,84px)/.94 'Bebas Neue',Arial,sans-serif;letter-spacing:.25px;color:#1b2b6b;max-width:900px;margin:12px 0 25px}
+.compare-wrap{max-width:1100px;margin:0 auto;padding:0 32px}
+.compare-hero{background:#f7f8fa;padding:90px 0 72px;border-bottom:1px solid #e5e7eb}
+.compare-hero h1{font:400 clamp(48px,7vw,82px)/.94 'Bebas Neue',Arial,sans-serif;letter-spacing:.2px;color:#1b2b6b;max-width:950px;margin:12px 0 24px}
 .compare-hero h1 span{color:#2cb99d}
-.compare-hero p,.compare-intro p{font-size:17px;line-height:1.75;color:#374151;max-width:800px}
-.compare-label{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#1e9c83;font-weight:800}
-.compare-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
-.compare-btn{display:inline-flex;justify-content:center;align-items:center;border-radius:12px;padding:13px 20px;font-size:14px;font-weight:800;border:1px solid #2cb99d}
+.compare-hero p{font-size:17px;line-height:1.7;color:#374151;max-width:820px}
+.compare-label{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#1e9c83;font-weight:800}
+.compare-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.compare-btn{display:inline-flex;justify-content:center;align-items:center;border-radius:12px;padding:13px 20px;font-size:14px;font-weight:800;border:1px solid #2cb99d;text-decoration:none}
+.compare-btn:hover{text-decoration:none}
 .compare-btn.solid{background:#2cb99d;color:#fff}
-.compare-btn.outline{border-color:#d1d5db;color:#1b2b6b;background:white}
-.compare-btn,.compare-btn:hover{text-decoration:none}
-.compare-main section{padding:76px 0}
-.compare-main h2{font:400 clamp(35px,5vw,55px)/1 'Bebas Neue',Arial,sans-serif;letter-spacing:.25px;color:#1b2b6b;margin:0 0 18px}
-.compare-main h3{font-size:18px;font-weight:800;color:#111827;margin:0 0 12px}
-.compare-main p{line-height:1.72}
-.compare-intro{display:grid;grid-template-columns:1fr 1.2fr;gap:45px;align-items:start}
+.compare-btn.outline{border-color:#d1d5db;color:#1b2b6b;background:#fff}
+.compare-main section{padding:65px 0}
+.compare-main h2{font:400 clamp(38px,5vw,55px)/1 'Bebas Neue',Arial,sans-serif;color:#1b2b6b;letter-spacing:.2px;margin:0 0 20px}
+.compare-main h3{font-size:16px;font-weight:800;color:#1b2b6b;margin:0 0 6px}
+.compare-main p{line-height:1.7}
+.compare-intro-copy{font-size:16px;line-height:1.7;color:#374151;max-width:830px}
+.compare-benefits{margin-top:24px;border-top:1px solid #e5e7eb;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.compare-benefit{display:grid;grid-template-columns:35px 1fr;gap:15px;padding:24px 22px 20px 0;background:transparent;border:0;border-bottom:1px solid #e5e7eb}
+.compare-benefit + .compare-benefit{padding-left:22px;border-left:1px solid #e5e7eb}
+.compare-benefit .number{font:400 27px 'Bebas Neue',Arial,sans-serif;color:#1e9c83;line-height:1}
+.compare-benefit strong{display:block;font-size:16px;line-height:1.35;color:#1b2b6b;margin-bottom:8px}
+.compare-benefit p{font-size:14px;color:#4b5563;line-height:1.65}
 .compare-table-section{background:#f7f8fa}
-.compare-table-scroll{overflow-x:auto;border:1px solid #e5e7eb;border-radius:18px;background:#fff}
-.compare-table{border-collapse:collapse;width:100%;min-width:745px;font-size:14px}
-.compare-table th,.compare-table td{padding:17px 18px;border-bottom:1px solid #e5e7eb;text-align:left;vertical-align:top;line-height:1.5}
-.compare-table th{font-size:14px;color:#1b2b6b;background:#edf1f6;font-weight:800}
-.compare-table th:nth-child(2){background:#e6f7f4}
-.compare-table td:first-child{font-weight:800;color:#111827;width:20%}
-.compare-table td:nth-child(2){background:#f6fcfa}
-.compare-table tr:last-child td{border-bottom:0}
-.compare-note{font-size:13px;color:#6b7280;margin-top:16px;line-height:1.7}
-.compare-fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
-.compare-fit{border:1px solid #e5e7eb;border-radius:18px;padding:24px}
-.compare-fit p{font-size:14px;color:#374151}
+.compare-table-scroll{overflow-x:auto;background:#fff;border:1px solid #e5e7eb;border-radius:15px}
+.compare-table{border-collapse:collapse;width:100%;min-width:805px;font-size:14px}
+.compare-table th,.compare-table td{padding:20px 17px;border-bottom:1px solid #e5e7eb;text-align:left;vertical-align:top;line-height:1.55}
+.compare-table thead th{font-size:15px;color:#1b2b6b;background:#edf1f6;font-weight:800}
+.compare-table thead th:nth-child(2){background:#e6f7f4}
+.compare-table tbody th{color:#1b2b6b;font-weight:800;min-width:145px;width:18%}
+.compare-table tbody td{width:27.3%;color:#374151}
+.compare-table tbody td:nth-child(2){background:#f5fbf9;color:#1b2b6b}
+.compare-table tr:last-child th,.compare-table tr:last-child td{border-bottom:0}
+.compare-note{font-size:13px;line-height:1.65;color:#6b7280;margin-top:17px;max-width:870px}
+.compare-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:25px 0;gap:0;border-top:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb}
+.compare-step{display:grid;grid-template-columns:27px 1fr;gap:13px;padding:22px 18px 20px 0;background:transparent;border:0}
+.compare-step+.compare-step{border-left:1px solid #e5e7eb;padding-left:18px}
+.compare-step span{font:400 26px 'Bebas Neue',Arial,sans-serif;color:#1e9c83;line-height:1}
+.compare-step p{font-size:13px;color:#4b5563}
+.compare-price{padding:14px 0;border-top:1px solid #e5e7eb;max-width:830px;font-size:14px;line-height:1.65;color:#374151;margin-top:22px}
 .compare-faq{background:#f7f8fa}
-.compare-faq details{border-bottom:1px solid #e5e7eb;padding:18px 0}
-.compare-faq summary{font-size:16px;font-weight:800;cursor:pointer;color:#1b2b6b}
-.compare-faq details p{margin-top:12px;max-width:800px;color:#374151}
-.compare-sources{background:#fff}
-.compare-sources p,.compare-sources li{font-size:14px;color:#374151;line-height:1.75}
-.compare-sources a{color:#1b2b6b;text-decoration:underline;text-underline-offset:3px}
-.compare-sources ul{padding-left:22px;margin-top:15px}
-.compare-footer{background:#1c2b3a;color:#fff;padding:40px 0}
-.compare-footer .compare-wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
-.compare-footer p{font-size:13px;color:rgba(255,255,255,.6)}
-.compare-footer a{color:#fff}
-.compare-nav-cta{font-size:13px;font-weight:800;background:#2cb99d;color:#fff;padding:10px 14px;border-radius:10px;white-space:nowrap}
-@media(max-width:750px){.compare-hero{padding:74px 0 55px}.compare-wrap{padding-left:24px;padding-right:24px}.compare-intro{grid-template-columns:1fr;gap:15px}.compare-fit-grid{grid-template-columns:1fr}.compare-main section{padding:58px 0}.compare-hero p{font-size:16px}.compare-table th,.compare-table td{padding:14px}.compare-nav-cta{font-size:12px;padding:9px 11px}.nav-in{gap:8px}}
-
-.compare-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
-.compare-benefit{background:#fff;border:1px solid #e5e7eb;padding:23px;border-radius:18px}
-.compare-benefit strong{display:block;color:#1b2b6b;font-size:17px;font-weight:800;margin-bottom:9px}
-.compare-benefit p{font-size:14px;line-height:1.7;color:#374151}
-.compare-benefit .number{font:400 29px 'Bebas Neue',Arial,sans-serif;color:#1e9c83;margin-bottom:10px}
-.compare-table td:nth-child(2){color:#1b2b6b;font-weight:700}
-.compare-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0}
-.compare-step{border:1px solid #e5e7eb;border-radius:18px;padding:21px;background:#fff}
-.compare-step span{font:400 29px 'Bebas Neue',Arial,sans-serif;color:#1e9c83}
-.compare-step h3{font-size:16px;margin:7px 0 8px}
-.compare-step p{font-size:13px;color:#374151}
-.compare-intro-copy{font-size:17px;line-height:1.7;color:#374151;max-width:850px}
-.compare-price{padding:16px 18px;border:1px solid #d5ece6;border-radius:14px;background:#f4fbf9;max-width:830px;font-size:14px;line-height:1.65;color:#374151;margin-top:25px}
-.compare-main section.compare-closing-cta{background:#1b2b6b;color:#fff;padding:62px 0}
+.compare-faq details{border-bottom:1px solid #e5e7eb;padding:19px 0}
+.compare-faq summary{font-size:16px;font-weight:800;cursor:pointer;color:#1b2b6b;line-height:1.4}
+.compare-faq details p{margin-top:12px;max-width:830px;color:#374151;font-size:15px}
+.compare-main section.compare-closing-cta{background:#1b2b6b;color:#fff;padding:58px 0}
 .compare-closing-cta h2{color:#fff}
-.compare-closing-cta p{color:rgba(255,255,255,.8);font-size:17px;max-width:780px}
-.compare-closing-cta .compare-btn.outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
-.compare-main section.compare-compact-sources{padding:15px 0 42px}
-.compare-compact-sources details{border-top:1px solid #e5e7eb;padding-top:18px}
+.compare-closing-cta p{color:rgba(255,255,255,.85);font-size:16px;max-width:780px}
+.compare-closing-cta .compare-btn.outline{background:transparent;color:white;border-color:rgba(255,255,255,.4)}
+.compare-main section.compare-compact-sources{padding:16px 0 38px}
+.compare-compact-sources details{border-top:1px solid #e5e7eb;padding-top:16px}
 .compare-compact-sources summary{font-size:13px;color:#6b7280;font-weight:700;cursor:pointer}
-.compare-compact-sources p,.compare-compact-sources li{font-size:13px;line-height:1.7;color:#6b7280}
-.compare-compact-sources ul{padding-left:19px;margin-top:8px}
+.compare-compact-sources p,.compare-compact-sources li{font-size:13px;line-height:1.6;color:#6b7280}
+.compare-compact-sources ul{padding-left:19px;margin-top:9px}
 .compare-compact-sources a{color:#1b2b6b;text-decoration:underline}
-@media(max-width:750px){.compare-benefits,.compare-steps{grid-template-columns:1fr}.compare-benefits{gap:11px}.compare-step{padding:18px}.compare-main section.compare-closing-cta{padding:52px 0}.compare-hero h1{font-size:clamp(46px,13vw,72px)}}
+.compare-nav-cta{font-size:13px;font-weight:800;background:#2cb99d;color:#fff;padding:10px 14px;border-radius:10px;white-space:nowrap}
+@media(max-width:900px){.compare-benefits{grid-template-columns:1fr}.compare-benefit,.compare-benefit+.compare-benefit{border-left:0;padding:17px 0;grid-template-columns:32px 1fr}.compare-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.compare-step:nth-child(3){border-left:0;border-top:1px solid #e5e7eb;padding-left:0}.compare-step:nth-child(4){border-top:1px solid #e5e7eb}}
+@media(max-width:750px){
+.compare-wrap{padding:0 24px}.compare-hero{padding:72px 0 52px}.compare-hero h1{font-size:clamp(45px,13vw,68px)}.compare-hero p{font-size:16px}
+.compare-main section{padding:55px 0}
+.compare-table-scroll{border:0;border-radius:0;overflow:visible;background:transparent}
+.compare-table{min-width:0;width:100%;display:block}
+.compare-table thead{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.compare-table tbody,.compare-table tr{display:block}
+.compare-table tr{border-top:1px solid #d7dee5;padding:17px 0 18px}
+.compare-table tr:last-child{border-bottom:1px solid #d7dee5}
+.compare-table tbody th{display:block;width:auto;min-width:0;padding:0 0 13px;font-size:17px;border:0;line-height:1.35}
+.compare-table tbody td{display:grid;width:100%;grid-template-columns:91px minmax(0,1fr);column-gap:13px;padding:11px 0;border:0;border-top:1px solid #e5e7eb;background:transparent;font-size:13px;line-height:1.58;overflow-wrap:break-word}
+.compare-table tbody td:nth-child(2){background:transparent;color:#1b2b6b;font-weight:700}
+.compare-table tbody td:before{content:attr(data-product);font-weight:800;color:#1b2b6b;font-size:12px}
+.compare-step{padding-right:10px}
+.compare-step+.compare-step{padding-left:12px}
+.compare-steps{margin:22px 0}
+.compare-nav-cta{font-size:12px;padding:9px 11px}.nav-in{gap:8px}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://soletasker.com.au/"},{"@type":"ListItem","position":2,"name":"SoleTasker vs Tradify and ServiceM8","item":"https://soletasker.com.au/compare/tradify-servicem8-alternative/"}]}
@@ -100,48 +105,55 @@
 <header class="compare-hero"><div class="compare-wrap"><div class="compare-label">Voice-first job and task management for Australian tradies</div><h1>SOLETASKER VS TRADIFY <span>&amp; SERVICEM8.</span></h1><p><strong>Jobs, tasks, site visits, quotes and invoices—all in one place.</strong> SoleTasker makes the admin faster to capture: tap the microphone, speak naturally, review the details and get back to the job.</p><div class="compare-cta"><a class="compare-btn solid" href="https://app.soletasker.com.au/signup">Try SoleTasker free</a><a class="compare-btn outline" href="/pricing">See pricing</a></div></div></header>
 <main class="compare-main">
 <section><div class="compare-wrap"><div class="compare-label">Why choose SoleTasker</div><h2>JOB MANAGEMENT THAT STARTS WITH YOUR VOICE.</h2>
-<p class="compare-intro-copy">SoleTasker covers the everyday work of a tradie job management app: jobs, tasks, site visits, quotes, invoices and documents. <strong>The difference is how quickly you can capture the details by speaking instead of typing.</strong></p>
+<p class="compare-intro-copy">SoleTasker keeps jobs, tasks, site visits, quotes and invoices together. <strong>Instead of starting with more forms and menus, start by speaking.</strong> Review the actions from your memo, keep everything connected to the right job and get back to work.</p>
 <div class="compare-benefits">
-<article class="compare-benefit"><div class="number">01</div><strong>Speak it on site</strong><p>Tap the microphone, speak naturally and review organised tasks, site notes or job actions before saving them to the right job.</p></article>
-<article class="compare-benefit"><div class="number">02</div><strong>Keep the day organised</strong><p>Assign tasks, book site visits, and build run sheets in My Day. Print, email or share the day's work with your team.</p></article>
-<article class="compare-benefit"><div class="number">03</div><strong>Get the paperwork done</strong><p>Create and email quotes with online acceptance, send itemised PDF invoices, generate SWMS and push invoice drafts to Xero.</p></article>
+<div class="compare-benefit"><div class="number">01</div><div><strong>Capture work with your voice</strong><p>Speak the job details while they're fresh. Review site notes, tasks and actions before you save them.</p></div></div>
+<div class="compare-benefit"><div class="number">02</div><div><strong>Manage jobs and your day</strong><p>Keep tasks, photos and work orders with the job, plan site visits and share My Day run sheets.</p></div></div>
+<div class="compare-benefit"><div class="number">03</div><div><strong>Quote, invoice and move on</strong><p>Send quotes for online acceptance, issue itemised PDF invoices and send drafts to Xero.</p></div></div>
 </div></div></section>
-<section class="compare-table-section"><div class="compare-wrap"><div class="compare-label">Compare everyday job management</div><h2>THE ESSENTIALS ARE HERE. THE WORKFLOW IS SIMPLER.</h2>
-<p class="compare-intro-copy" style="margin-bottom:24px">All three apps help manage jobs from quote to invoice. SoleTasker puts voice capture and a clear daily task view at the centre of the experience.</p>
-<div class="compare-table-scroll" role="region" aria-label="SoleTasker compared with Tradify and ServiceM8" tabindex="0">
-<table class="compare-table"><thead><tr><th scope="col">Everyday work</th><th scope="col">SoleTasker</th><th scope="col">Tradify</th><th scope="col">ServiceM8</th></tr></thead><tbody>
-<tr><td>Capture job details</td><td>Speak, review and save tasks, site notes and job actions.</td><td>Mobile job records and notes.</td><td>Mobile job cards and AI tools.</td></tr>
-<tr><td>Manage jobs &amp; tasks</td><td>Jobs, assigned tasks, photos, documents and work orders together.</td><td>Jobs, tasks and work records.</td><td>Job cards, tasks and checklists.</td></tr>
-<tr><td>Schedule work</td><td>My Day, site visits, team run sheets to print, email or share.</td><td>Job scheduling and calendar.</td><td>Scheduling and dispatch.</td></tr>
-<tr><td>Quotes</td><td>Create and email quotes with a customer acceptance link.</td><td>Prepare and send quotes.</td><td>Prepare and send quotes.</td></tr>
-<tr><td>Invoices</td><td>Create itemised invoices and email PDF invoices.</td><td>Create and send invoices.</td><td>Create and send invoices.</td></tr>
-<tr><td>Xero</td><td>Push a checked invoice as a Xero draft.</td><td>Xero accounting integration.</td><td>Xero accounting integration.</td></tr>
-<tr><td>Site records</td><td>Site/visit notes, documents, photos, SWMS PDFs.</td><td>Job documentation and records.</td><td>Job documentation and forms.</td></tr>
-</tbody></table></div>
-<p class="compare-note">A practical view of the core workflows rather than an exhaustive feature audit. Tradify and ServiceM8 also offer broader automation and field-service integrations. Refer to each provider's current plans for specific advanced requirements.</p>
+<section class="compare-table-section"><div class="compare-wrap">
+<div class="compare-label">Feature by feature</div><h2>SEE WHAT YOU ACTUALLY GET.</h2>
+<p class="compare-intro-copy" style="margin-bottom:24px">All three can manage jobs, quotes, schedules and invoices. The detail is in <strong>how each one handles the work</strong>—especially voice entry, everyday planning, business admin and price.</p>
+<div class="compare-table-scroll" role="region" aria-label="Detailed comparison of SoleTasker, Tradify and ServiceM8" tabindex="0">
+<table class="compare-table"><thead><tr><th scope="col">What matters</th><th scope="col">SoleTasker</th><th scope="col">Tradify</th><th scope="col">ServiceM8</th></tr></thead>
+<tbody><tr><th scope="row">Start with voice</th><td data-product="SoleTasker">Speak a memo, review suggested tasks, site notes and job actions, then save what belongs to the job.</td><td data-product="Tradify">Add job notes and tasks through the app; SmartWrite helps draft and improve text for jobs, quotes and invoices.</td><td data-product="ServiceM8">Dictate job notes or use ServiceM8 Chat / Office Agent to ask about a job and prepare supported actions by voice.</td></tr>
+<tr><th scope="row">Job &amp; task management</th><td data-product="SoleTasker">Jobs with scope, photos, documents, assigned tasks, reminders and unfinished work in one record.</td><td data-product="Tradify">Jobs and documents, notes, task lists, job tracking and staff timesheets.</td><td data-product="ServiceM8">Job cards with notes, files, job diary, checklists and team job actions.</td></tr>
+<tr><th scope="row">Daily scheduling</th><td data-product="SoleTasker">Book site visits, organise My Day and build daily run sheets to print, email or share with your crew.</td><td data-product="Tradify">Staff scheduling, job calendar, appointment notifications and Google Calendar connection.</td><td data-product="ServiceM8">Job scheduling and dispatch with mobile staff notifications; further automation on supported plans.</td></tr>
+<tr><th scope="row">Quotes &amp; acceptance</th><td data-product="SoleTasker">Create and email quotes with an acceptance link. A customer-accepted quote can create a job.</td><td data-product="Tradify">Send branded quotes with online acceptance, quote options and reminders on supported plans.</td><td data-product="ServiceM8">Send online quotes for customer acceptance, with options, signatures and proposals.</td></tr>
+<tr><th scope="row">Invoicing &amp; getting paid</th><td data-product="SoleTasker">Create itemised invoices, send PDFs to customers and push checked invoices into Xero as drafts.</td><td data-product="Tradify">Branded invoicing, progress invoicing, payment tracking, reminders and online payment options.</td><td data-product="ServiceM8">Mobile invoicing, card payments, automated writing assistance and quote-to-invoice workflows.</td></tr>
+<tr><th scope="row">SWMS &amp; job documentation</th><td data-product="SoleTasker">Prepare site-specific SWMS PDFs; keep site/visit notes, job photos and completed certificate files with jobs.</td><td data-product="Tradify">Digital forms and certificates, job documents and photos; availability varies with plan and form type.</td><td data-product="ServiceM8">Electronic forms and job documents, with a Forms add-on and plan-dependent capabilities.</td></tr>
+<tr><th scope="row">Calendar &amp; accounting</th><td data-product="SoleTasker">Read-only Google, Apple and Outlook calendar subscription; invoices pushed as Xero drafts.</td><td data-product="Tradify">Google Calendar connection plus accounting sync with Xero, MYOB and QuickBooks.</td><td data-product="ServiceM8">Built-in job scheduling plus Xero, MYOB and QuickBooks syncing; other integrations available.</td></tr>
+<tr><th scope="row">Published Australian pricing</th><td data-product="SoleTasker">$29/month ex GST after 7 days free; one advertised plan, with 300 voice captures/month (up to 2 minutes each).</td><td data-product="Tradify">Lite from $48 per user/month ex GST; higher tiers and optional add-ons.</td><td data-product="ServiceM8">Free: 1 user and up to 30 new jobs/month. Starter: $29/month incl GST with 50 new jobs/month; higher plans available.</td></tr></tbody></table>
+</div>
+<p class="compare-note">Price and feature information checked against official Australian provider pages on 28 November 2026. GST, monthly job allowances, plan tiers and paid add-ons differ. This is a feature and workflow comparison—not a measured speed test or a claim of identical capabilities.</p>
 </div></section>
 <section><div class="compare-wrap"><div class="compare-label">What a normal day looks like</div><h2>FROM SITE VISIT TO FINAL INVOICE.</h2>
 <p class="compare-intro-copy">Talk through the job details while they're fresh. Keep the work and paperwork connected rather than rebuilding it all later.</p>
-<div class="compare-steps">
-<article class="compare-step"><span>01</span><h3>Speak the details</h3><p>Capture a site or visit note and create tasks. Review before saving.</p></article>
-<article class="compare-step"><span>02</span><h3>Plan the day</h3><p>Assign tasks, book visits and organise daily work through My Day.</p></article>
-<article class="compare-step"><span>03</span><h3>Send the quote</h3><p>Create and email a quote. Customer acceptance can create the job.</p></article>
-<article class="compare-step"><span>04</span><h3>Issue the invoice</h3><p>Review your invoice, send a PDF or push a draft to Xero.</p></article>
-</div>
-<div class="compare-price"><strong>Straightforward pricing:</strong> $29 AUD/month ex GST after a 7-day free trial, as currently listed on the SoleTasker website. Built for Australian sole traders and small crews.</div>
+<ol class="compare-steps" aria-label="SoleTasker everyday workflow">
+<li class="compare-step"><span>01</span><div><h3>Speak</h3><p>Capture the site or visit details.</p></div></li>
+<li class="compare-step"><span>02</span><div><h3>Review</h3><p>Confirm notes, tasks and job actions.</p></div></li>
+<li class="compare-step"><span>03</span><div><h3>Organise</h3><p>Assign work and plan My Day.</p></div></li>
+<li class="compare-step"><span>04</span><div><h3>Send</h3><p>Finish the quote or invoice.</p></div></li>
+</ol>
+<div class="compare-price"><strong>Straightforward pricing:</strong> $29 AUD/month ex GST after a 7-day free trial, as currently listed on SoleTasker's pricing page. A single published plan, with 300 voice captures per month and no separate feature tiers.</div>
 </div></section>
 <section class="compare-faq"><div class="compare-wrap"><div class="compare-label">Common questions</div><h2>WORK THE WAY YOU WANT TO WORK.</h2>
 <details><summary>Can I use SoleTasker from quote to invoice?</summary><p>Yes. Create and email quotes with online acceptance, organise jobs, tasks and site visits, and send itemised invoices as PDFs. If you use Xero, send checked invoices across as drafts for approval.</p></details>
-<details><summary>Why choose SoleTasker over a larger job management system?</summary><p>SoleTasker makes speaking the natural starting point. Capture job details and tasks quickly, review them and save them against the job, with My Day and everyday paperwork close at hand. It's designed around the workflow of a sole trader or small trade team.</p></details>
+<details><summary>Why choose SoleTasker over a larger job management system?</summary><p>SoleTasker is designed around a direct voice-to-job workflow: speak naturally, review proposed tasks and site notes, and save them against the job. ServiceM8 also offers AI voice assistants and dictation, while Tradify offers SmartWrite. SoleTasker's emphasis is keeping voice capture, tasks and everyday job admin straightforward for sole traders and small crews.</p></details>
 <details><summary>Can I schedule work and assign tasks to my team?</summary><p>Yes. Organise booked site visits and daily tasks in My Day, assign tasks and prepare run sheets to print, email or share with your team.</p></details>
 <details><summary>What about SWMS and compliance certificates?</summary><p>Prepare site-specific SWMS PDFs in SoleTasker. Capture certificate work descriptions and attach completed certificate documents to the relevant job. Official certificates are still issued through the applicable approved process.</p></details>
 <details><summary>How do my calendar and Xero connect?</summary><p>Push checked invoices to Xero as drafts. Subscribe to SoleTasker's read-only calendar feed in Google, Apple or Outlook to see booked visits, tasks, reminders and My Day alongside your other commitments.</p></details>
 </div></section>
 <section class="compare-closing-cta"><div class="compare-wrap"><div class="compare-label" style="color:#2cb99d">Time back on the tools</div><h2>LESS TYPING. MORE JOBS MOVING.</h2><p>Capture the work by voice, organise your team and finish the quotes and invoices in one place. Try the workflow on a real job.</p>
 <div class="compare-cta"><a href="https://app.soletasker.com.au/signup" class="compare-btn solid">Try SoleTasker free</a><a href="/use-cases" class="compare-btn outline">See trade use cases</a></div></div></section>
-<section class="compare-compact-sources"><div class="compare-wrap"><details><summary>Comparison sources and details</summary><p style="margin-top:12px">Comparison based on official Australian product websites checked 28 November 2026. Features and prices can change. SoleTasker is independent and is not affiliated with Tradify or ServiceM8. The calendar feed is read-only, meaning changes in external calendars do not update SoleTasker.</p>
-<ul><li><a href="https://www.tradifyhq.com/au/features" target="_blank" rel="noopener noreferrer">Tradify features</a> and <a href="https://www.tradifyhq.com/au/pricing" target="_blank" rel="noopener noreferrer">pricing</a></li>
-<li><a href="https://www.servicem8.com/au/feature-overview" target="_blank" rel="noopener noreferrer">ServiceM8 features</a> and <a href="https://www.servicem8.com/au/pricing" target="_blank" rel="noopener noreferrer">pricing</a></li></ul></details></div></section>
+<section class="compare-compact-sources"><div class="compare-wrap"><details><summary>Official sources, pricing notes and comparison methodology</summary>
+<p style="margin-top:12px">Reviewed 28 November 2026. Competitor capabilities come from their Australian product and pricing pages, plus published voice-assistant documentation. Some advanced features require a qualifying plan or add-on. Pricing may change and should be confirmed directly with each provider. ServiceM8 Australian website prices include GST; Tradify Australian pricing and SoleTasker advertised pricing exclude GST. The comparison is maintained by SoleTasker, which is independent of Tradify and ServiceM8.</p>
+<ul>
+<li><a href="https://www.tradifyhq.com/au/features" target="_blank" rel="noopener noreferrer">Tradify — full feature list</a> and <a href="https://www.tradifyhq.com/au/pricing" target="_blank" rel="noopener noreferrer">Australian pricing and plan features</a></li>
+<li><a href="https://help.tradifyhq.com/hc/en-us/articles/39976197804697-Use-SmartWrite-to-Enhance-Your-Writing-on-Tradify-Web" target="_blank" rel="noopener noreferrer">Tradify — SmartWrite</a></li>
+<li><a href="https://www.servicem8.com/au/feature-overview" target="_blank" rel="noopener noreferrer">ServiceM8 — full feature list</a> and <a href="https://www.servicem8.com/au/pricing" target="_blank" rel="noopener noreferrer">Australian pricing and plan allowances</a></li>
+<li><a href="https://support.servicem8.com/help-center/servicem8-add-ons/faq/how-to-use-servicem8-chat" target="_blank" rel="noopener noreferrer">ServiceM8 — voice-activated Chat</a> and <a href="https://support.servicem8.com/help-center/servicem8-add-ons/office-agent/talk-to-office-agent-from-the-servicem8-app" target="_blank" rel="noopener noreferrer">Office Agent</a></li>
+</ul></details></div></section>
 </main>
 <footer style="background:var(--navy);padding:48px 32px 28px">
   <div style="max-width:1100px;margin:0 auto">
