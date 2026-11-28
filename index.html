@@ -1615,13 +1615,13 @@ if(!location.hash){window.scrollTo(0,0);}
     <div class="myday-copy rev">
       <div class="myday-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M3 10h18"></path></svg><span>NEW — MY DAY</span></div>
       <h2>BUILD THE DAY.<span>KEEP THE TEAM CLEAR.</span></h2>
-      <p class="myday-lead">Build a simple run sheet for yourself or an individual team member. Add the tasks and jobs that matter for that day, in the order you want them.</p>
+      <p class="myday-lead">Plan jobs and tasks with simple daily scheduling in My Day. Book site visits and organise the work for yourself or individual team members, in the order that suits your day.</p>
       <ul class="myday-points">
         <li>Choose your own My Day, one team member, or everyone.</li>
         <li>Putting a task in someone&apos;s My Day does not change who it is assigned to.</li>
         <li>Tick work off on site so the day stays clear.</li>
       </ul>
-      <div class="myday-note">It&apos;s a deliberate daily view, not scheduling or dispatch. You decide what belongs there.</div>
+      <div class="myday-note">Simple scheduling for jobs, site visits and daily tasks — without complicated drag-and-drop dispatch or route optimisation.</div>
     </div>
     <div class="myday-device-wrap rev">
 
@@ -2364,7 +2364,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
           <span class="faq-icon" style="font-size:22px;color:var(--teal);flex-shrink:0;transition:transform .3s">+</span>
         </button>
         <div class="faq-ans" style="display:none;padding-top:14px">
-          <p style="font-size:15px;color:var(--ink-soft);line-height:1.8">SoleTasker is lightweight tradie task-management software for operators who need voice capture, tasks, reminders and job records but do not need scheduling, dispatch or a large field-service platform.</p>
+          <p style="font-size:15px;color:var(--ink-soft);line-height:1.8">SoleTasker is lightweight voice-first job and task management software for Australian tradies. Plan jobs, tasks and booked site visits in My Day without the complexity of a large dispatch platform.</p>
         </div>
       </div>
 
@@ -2384,8 +2384,16 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
           <span class="faq-icon" style="font-size:22px;color:var(--teal);flex-shrink:0;transition:transform .3s">+</span>
         </button>
         <div class="faq-ans" style="display:none;padding-top:14px">
-          <p style="font-size:15px;color:var(--ink-soft);line-height:1.8">Yes. My Day is a simple run sheet you build deliberately for yourself or an individual team member. Add the tasks and jobs that person needs in front of them without turning SoleTasker into scheduling software.</p>
+          <p style="font-size:15px;color:var(--ink-soft);line-height:1.8">Yes. My Day lets you plan jobs and tasks for yourself or individual team members. You can book site visits and view scheduled work without needing a drag-and-drop dispatch board.</p>
         </div>
+      </div>
+
+      <div class="faq-item" style="border-bottom:1px solid var(--line);padding:20px 0">
+        <button onclick="toggleFaq(this)" style="width:100%;text-align:left;background:none;border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0">
+          <span style="font-size:17px;font-weight:700;color:var(--ink);line-height:1.4">Does SoleTasker offer job scheduling?</span>
+          <span class="faq-icon" style="font-size:22px;color:var(--teal);flex-shrink:0;transition:transform .3s">+</span>
+        </button>
+        <div class="faq-ans" style="display:none;padding-top:14px"><p style="font-size:15px;color:var(--ink-soft);line-height:1.8">Yes. Book site visits with dates and times, organise jobs and tasks in My Day for yourself or team members, and see booked visits in your calendar. SoleTasker focuses on practical daily scheduling rather than drag-and-drop dispatch or route optimisation.</p></div>
       </div>
 
       <div class="faq-item" style="border-bottom:1px solid var(--line);padding:20px 0">
@@ -2464,9 +2472,10 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
     {"@type":"Question","name":"How does voice to structured tasks work for electricians, plumbers, and builders?","acceptedAnswer":{"@type":"Answer","text":"Tap the microphone and speak naturally. A normal capture can become a task, reminder or job note. From an existing job, Wrap Up can propose several actions from one memo. You review and choose what to save before anything changes."}},
     {"@type":"Question","name":"What is Wrap Up?","acceptedAnswer":{"@type":"Answer","text":"Wrap Up lets you finish a job with one voice memo. SoleTasker can propose job notes, tasks, unfinished work, invoice and certificate admin items, email drafts, future prospects and job completion. You review and choose what to save. Nothing is created, sent or changed until you confirm it."}},
     {"@type":"Question","name":"Can I use voice capture on site without typing?","acceptedAnswer":{"@type":"Answer","text":"Yes. Voice capture avoids typing long notes while you are on site or in the van. It is not always listening or completely hands-free: you tap the microphone, speak, then review and save the result."}},
-    {"@type":"Question","name":"What is the simplest tradie task management software for small operators?","acceptedAnswer":{"@type":"Answer","text":"SoleTasker is lightweight tradie task-management software for operators who need voice capture, tasks, reminders and job records but do not need scheduling, dispatch or a large field-service platform."}},
+    {"@type":"Question","name":"What is the simplest tradie task management software for small operators?","acceptedAnswer":{"@type":"Answer","text":"SoleTasker is lightweight voice-first job and task management software for Australian tradies. Plan jobs, tasks and booked site visits in My Day without the complexity of a large dispatch platform."}},
     {"@type":"Question","name":"Can I track invoices and certificates using voice notes?","acceptedAnswer":{"@type":"Answer","text":"You can keep invoice and certificate records against the relevant job and track outstanding admin. Wrap Up can propose invoice and certificate admin items for you to review. Create an invoice inside SoleTasker, check the line items, then send it to your customer as a PDF or push it to Xero as a draft. Certificate notes still need to be completed in your certification system."}},
-    {"@type":"Question","name":"Can I structure my day and the day of my team?","acceptedAnswer":{"@type":"Answer","text":"Yes. My Day is a simple run sheet you build deliberately for yourself or an individual team member. Add the tasks and jobs that person needs in front of them without turning SoleTasker into scheduling software."}},
+    {"@type":"Question","name":"Can I structure my day and the day of my team?","acceptedAnswer":{"@type":"Answer","text":"Yes. My Day lets you plan jobs and tasks for yourself or individual team members. You can book site visits and view scheduled work without needing a drag-and-drop dispatch board."}},
+    {"@type":"Question","name":"Does SoleTasker offer job scheduling?","acceptedAnswer":{"@type":"Answer","text":"Yes. Book site visits with dates and times, organise jobs and tasks in My Day for yourself or team members, and see booked visits in your calendar. SoleTasker focuses on practical daily scheduling rather than drag-and-drop dispatch or route optimisation."}},
     {"@type":"Question","name":"Can customers send job details directly into the system?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send a secure, single-use job intake link to a customer or builder. Their details and photos arrive as a job request for you to review and edit before accepting it as a job."}},
     {"@type":"Question","name":"Does SoleTasker send Google review requests for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Save your Google review link and SoleTasker can prepare a review-request message using the customer's phone number. You check the message and tap send from your phone."}},
     {"@type":"Question","name":"What is a Future Prospect?","acceptedAnswer":{"@type":"Answer","text":"When a customer mentions possible extra work—such as an EV charger or switchboard upgrade—record it as a Future Prospect against the job. It remains marked so you can find and follow it up later."}},
