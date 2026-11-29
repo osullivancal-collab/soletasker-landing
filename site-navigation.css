@@ -1,0 +1,24 @@
+/* Shared Trades navigation, loaded after page-specific styles. */
+nav .nav-links{align-items:center}
+nav .nav-links > a,nav .nav-links > .nav-trades > summary{line-height:1.4;white-space:nowrap}
+nav .nav-links > .nav-trades{display:block;align-self:center;margin:0;padding:0;flex:0 0 auto}
+nav .nav-links > .nav-trades > summary{margin:0;padding:0;align-items:center}
+nav .nav-trades:not([open]) > .nav-trades-menu{display:none}
+nav .nav-trades[open] > .nav-trades-menu{display:grid;top:calc(100% + 14px)}
+nav .nav-trades summary:focus-visible,.mob-menu .mob-trades summary:focus-visible,.mob-menu .mob-trade-links a:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.mob-menu{max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:10px 0;background:#fff}
+.mob-menu.open{display:block}
+.mob-menu > a,.mob-menu > .mob-trades > summary{display:flex;align-items:center;min-height:50px;padding:14px 24px;font-size:15px;font-weight:700;line-height:1.4;color:var(--ink-mid);box-sizing:border-box}
+.mob-menu > a,.mob-menu > .mob-trades{border-bottom:1px solid var(--line-lt,#f0f2f4)}
+.mob-menu > a:last-child{border-bottom:0}
+.mob-menu > .mob-trades > summary{justify-content:space-between}
+.mob-menu .mob-trades:not([open]) > .mob-trade-links{display:none}
+.mob-menu .mob-trades[open] > .mob-trade-links{display:flex;flex-direction:column;gap:0;padding:0 24px 8px 38px}
+.mob-menu .mob-trade-links > a{display:flex;align-items:center;min-height:42px;padding:10px 0;border:0;font-size:14px;font-weight:650;line-height:1.4;color:var(--ink-soft);box-sizing:border-box}
+@media(max-width:1050px){
+  nav .nav-links{display:none!important}
+  nav .burger{display:flex!important}
+}
+@media(min-width:1051px){
+  .mob-menu,.mob-menu.open{display:none!important}
+}
