@@ -1,3 +1,5 @@
+> **Historical reference — superseded for maintenance by [README.md](README.md).** Read the README first. This file records September 2026 design/SEO decisions and contains dated product, pricing, routing and design statements. Do not use these to override current approved main, current product truth or the README's scope and verification rules.
+
 # SoleTasker SEO Preservation Guardrail
 
 Last audited: 2026-09-08
