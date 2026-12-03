@@ -65,11 +65,11 @@ Light-section titles use Sole brand blue, with established teal accents. Dark na
 
 ## 3. Navigation — one site, one contract
 
-All marketing pages must have equivalent working header navigation, including desktop and mobile variants. Legal pages currently have compact headers; do not redesign those headers incidentally. All 18 public pages MUST have the same full footer, including Privacy and Terms. The homepage footer is canonical. Standalone email signature templates are not public marketing pages.
+All 18 public pages must have equivalent working header navigation, including desktop and mobile variants and Privacy and Terms. All 18 public pages MUST have the same full footer, including Privacy and Terms. The homepage footer is canonical. Standalone email signature templates are not public marketing pages.
 
 ### Header
 
-Homepage order: How it works, Use Cases, Trades, Job intake, Pricing, FAQ, Contact us; logo returns home, Log in opens the app. Keep equivalent destinations on marketing pages and preserve keyboard access and burger/dropdown behaviour.
+Homepage order: How it works, Use Cases, Trades, Resources, Pricing, FAQ, Contact us; logo returns home, Log in opens the app. Resources contains Blog (/#blog-preview) and Compare job management apps (/compare/tradify-servicem8-alternative/). Job intake remains in the footer, not the header. Keep equivalent destinations on marketing pages and preserve keyboard access and burger/dropdown behaviour.
 
 - `site-navigation.css` is the shared navigation override, loaded after page-specific CSS on the marketing pages. Desktop Trades must align with neighbouring links; mobile Trades must expand to a vertical list, not an inline row. Preserve 1050px/1051px shared breakpoint, scrolling mobile menu, 64px header, accessible expanded states, focus and dismissal.
 - Test every dropdown option and the last item on short mobile screens. Do not replace links with spans, inert labels, empty hrefs, JavaScript-only destinations or placeholder anchors.
@@ -108,7 +108,7 @@ Keep Sign Up commercial text and copyright/tagline identical across pages. The d
 ### Functional destinations and blog
 
 - Logo/home -> `/`; login -> `https://app.soletasker.com.au`; signup-intent buttons -> `https://app.soletasker.com.au/signup`. Do not send signup traffic to login.
-- Homepage deep links: `#workflow`, `#intake`, `#faq-page`, `#blog-preview`. Test from homepage and other pages, including directly loading the URL, repeated clicks, scrolling past the fixed header and browser back/forward. FAQ is initially hidden and must be revealed when linked.
+- Homepage deep links: `#workflow`, `#intake`, `#faq-page`, `#blog-preview`. Test from homepage and other pages, including directly loading the URL, repeated clicks, scrolling past the fixed header and browser back/forward. Keep valid section identifiers in the URL; never erase the hash after scrolling. Shared interaction logic lives in site-navigation.js. FAQ is initially hidden and must be revealed when linked.
 - Footer Blog always opens the homepage three-story carousel, **not** the first article at `/blog`. Preserve the existing story URLs: `/blog`, `/blog/voice-first-entry/`, `/blog/choosing-job-management-software/`. Test previous/next, count, touch swipe, keyboard access, all story links and return navigation. When a blog is added, update the carousel, sitemap and relevant internal links; test first and last cards. Do not change the first article's indexed URL into a new blog index without an approved SEO migration.
 - Verify every real destination, not just the presence of an href. Check clean paths, nested page relative paths, redirects, anchor visibility, click handlers and mobile scroll. For external app links verify arrival at the intended entry page without creating accounts or making purchases unless authorised.
 
