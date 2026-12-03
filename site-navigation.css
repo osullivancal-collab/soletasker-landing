@@ -22,3 +22,14 @@ nav .nav-trades summary:focus-visible,.mob-menu .mob-trades summary:focus-visibl
 @media(min-width:1051px){
   .mob-menu,.mob-menu.open{display:none!important}
 }
+
+/* Keep mobile controls within the viewport and provide a usable menu tap target. */
+@media(max-width:1050px){
+  nav .nav-in{gap:12px!important;min-width:0}
+  nav .nav-in>a:first-child{min-width:0;max-width:55%;flex-shrink:1!important}
+  nav .nav-in>a:first-child img{max-width:100%;object-fit:contain}
+  nav .nav-r{flex:0 0 auto;gap:6px}
+  nav .burger{flex:0 0 40px;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:40px;height:40px;padding:6px;position:relative;z-index:1}
+  nav .burger span{margin:0;flex-shrink:0;pointer-events:none}
+}
+nav .nav-resources .nav-trades-menu a{white-space:normal}
