@@ -100,8 +100,9 @@ Homepage order: How it works, Use Cases, Trades, Resources, Pricing, FAQ, Contac
 | Legal | Contact Us | /contact/ |
 | Legal | FAQ | /#faq-page |
 | Sign Up | Get Started | https://app.soletasker.com.au/signup |
+| Footer branding | Leave us a Google review | https://g.page/r/CUyW1L7KWAMcEAE/review |
 
-Keep Sign Up commercial text and copyright/tagline identical across pages. The duplicate Contact/FAQ entries are intentional in the approved footer. Do not remove, rename or reorder options without approval. Current footer has 21 link instances per page (378 across 18 pages); update the expected counts when authorised changes add pages/links.
+Keep Sign Up commercial text and copyright/tagline identical across pages. The duplicate Contact/FAQ entries are intentional in the approved footer. Do not remove, rename or reorder options without approval. Current footer has 22 link instances per page (396 across 18 pages); update the expected counts when authorised changes add pages/links. The Google review link appears beneath the copyright line using existing footer link styling; retain the exact owner-supplied URL.
 
 **Known architectural debt:** footer markup is currently duplicated in 18 HTML files. An identical snapshot does not eliminate drift. Until a shared static build-time template is implemented, any footer edit MUST update every public page and compare all footer blocks for equality. Any header edit MUST review all header variants and shared stylesheet. Preferred future improvement: one shared build-time header/footer source with static crawlable anchors and an automated parity check, as a separate approved change. Do not hide important links behind client-side injection or introduce a framework/build migration casually.
 
