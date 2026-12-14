@@ -215,7 +215,7 @@ Current title:
 Current description:
 
 ```html
-<meta name="description" content="SoleTasker pricing. One plan at $29/month ex GST for Australian tradies. 7 days free, no card needed. Voice to task, job tracking, invoices, certs."/>
+<meta name="description" content="SoleTasker pricing. One plan at $29/month ex GST for Australian tradies. 14 days free, no card needed. Voice to task, job tracking, invoices, certs."/>
 ```
 
 Current canonical:
@@ -228,7 +228,7 @@ Pricing content should remain crawlable text and continue to cover, if still com
 
 - SoleTasker
 - $29/month ex GST
-- 7-day free trial
+- 14-day free trial
 - no card required
 - Australian tradies
 - voice-to-task/product category

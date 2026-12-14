@@ -380,7 +380,7 @@ The marketing site must not accidentally revert these CTAs to a generic app logi
 Current launch model:
 
 - AUD $29/month + GST
-- 7-day free trial
+- 14-day free trial
 - no card required to start trial
 - no automatic charge at the end of the free trial
 - user subscribes manually when required
